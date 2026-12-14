@@ -125,7 +125,7 @@ Setelah memilih deret, pengguna akan diminta memilih mode Strict atau Non-Strict
 
 **Contoh Running Program**
 
-![alt text](<images/Screenshot 2026-12-14 194505.png>)
+![alt text](images/LMIS_run.png)
 
 
 ### 7. Struktur Program
